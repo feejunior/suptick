@@ -1,0 +1,58 @@
+{
+  "tickets": [
+    {
+      "id": "54132054-2af0-4622-8173-0da82100bf2f",
+      "equipament": "MacBook",
+      "description": "Não liga",
+      "user_name": "FJ",
+      "status": "open",
+      "created_at": "2026-12-08T02:33:23.235Z",
+      "updated_at": "2026-12-08T02:33:23.236Z"
+    },
+    {
+      "id": "2bc0a1af-9b79-4abc-8a34-2a7232306e48",
+      "equipament": "MacBook",
+      "description": "Não liga",
+      "user_name": "FJ",
+      "status": "open",
+      "created_at": "2026-12-08T02:33:25.727Z",
+      "updated_at": "2026-12-08T02:33:25.727Z"
+    },
+    {
+      "id": "4e67ae15-6eef-4f25-b1d8-aa6c00e2a41a",
+      "equipament": "MacBook",
+      "description": "Não liga",
+      "user_name": "FJ",
+      "status": "open",
+      "created_at": "2026-12-08T02:37:07.122Z",
+      "updated_at": "2026-12-08T02:37:07.123Z"
+    },
+    {
+      "id": "1a1718d8-e4f4-4f6a-b9c7-7a3a44bf2ba8",
+      "equipament": "MacBook",
+      "description": "Não liga",
+      "user_name": "FJ",
+      "status": "open",
+      "created_at": "2026-12-08T02:37:38.062Z",
+      "updated_at": "2026-12-08T02:37:38.062Z"
+    },
+    {
+      "id": "71a6cb0a-0ed3-480e-80e1-88e75bd86816",
+      "equipament": "MacBook",
+      "description": "Não liga",
+      "user_name": "FJ",
+      "status": "open",
+      "created_at": "2026-12-08T02:37:39.171Z",
+      "updated_at": "2026-12-08T02:37:39.171Z"
+    },
+    {
+      "id": "e85360c6-7c4d-4caa-92bd-e9dd21de9a02",
+      "equipament": "MacBook",
+      "description": "Não liga",
+      "user_name": "FJ",
+      "status": "open",
+      "created_at": "2026-12-08T02:40:22.074Z",
+      "updated_at": "2026-12-08T02:40:22.074Z"
+    }
+  ]
+}
